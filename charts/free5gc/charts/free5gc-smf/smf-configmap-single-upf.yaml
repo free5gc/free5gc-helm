@@ -60,6 +60,7 @@ data:
         listenAddr: POD_IP_ADDR
         externalAddr: POD_IP_ADDR
 {{- end }}
+        heartbeatInterval: {{ .configuration.pfcp.heartbeatInterval }}
 
 {{- if $.Values.global.smf.multus.enabled }}
       # Multus mode: Use static UPF N4 IP addresses
