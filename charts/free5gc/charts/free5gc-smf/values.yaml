@@ -142,6 +142,8 @@ smf:
     sbi:
       tls:
         verify: false # Verify outgoing SBI HTTPS certificates
+    pfcp:
+      heartbeatInterval: 10s # PFCP Heartbeat to each UPF, which detects a UPF restart (0 turns it off)
     serviceNameList: |-
         - nsmf-pdusession
         - nsmf-event-exposure

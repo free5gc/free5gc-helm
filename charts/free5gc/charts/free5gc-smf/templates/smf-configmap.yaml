@@ -64,6 +64,7 @@ data:
         listenAddr: POD_IP_ADDR
         externalAddr: POD_IP_ADDR
 {{- end }}
+        heartbeatInterval: {{ .configuration.pfcp.heartbeatInterval }}
 
       {{- include (printf "free5gc-smf.%sConfig" $arch) $ | nindent 6 }}
 
