@@ -47,7 +47,7 @@ chf:
   replicaCount: 1
   image:
     name: free5gc/chf
-    tag: v4.3.0
+    tag: v4.3.1
     pullPolicy: IfNotPresent
   service:
     type: ClusterIP
