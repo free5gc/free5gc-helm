@@ -29,3 +29,6 @@ jobs:
       - name: Run chart-testing (lint)
         run: |
           helm lint --with-subcharts $(find charts -mindepth 1 -maxdepth 1 -type d ! -name free-ran-ue | sort)
+
+      - name: Check NF registration addresses
+        run: bash ci/test-nf-registration.sh
