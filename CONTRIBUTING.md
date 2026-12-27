@@ -7,7 +7,7 @@ Feel free to open an issue to discuss new features before contributing.
 ## Package the helm charts
 ### free5GC
 ```bash
-export appVersion=v3.3.0    # free5GC tag
+export appVersion=v4.3.1    # free5GC tag
 helm package --app-version $appVersion --destination repo/ charts/free5gc
 helm package --app-version $appVersion --destination repo/ charts/free5gc/charts/*
 ```
